@@ -1,6 +1,6 @@
 ---
 title: "Digital Asset Digest: 07 December 2026"
-date: 2026-12-07T09:52:33+00:00
+date: 2026-12-07T10:16:47+00:00
 draft: false
 tags: ["digital-assets", "cbdc", "regulation", "tokenisation"]
 categories: ["Intelligence"]
@@ -8,31 +8,23 @@ summary: "Weekly synthesis of wholesale banking, CBDCs, RWAs, and digital asset 
 ---
 
 ## In one minute
-* **UK regulators set out tokenisation roadmap.** The Financial Conduct Authority and Bank of England published an 18-point roadmap for wholesale markets.
-* **Euroclear and Clearstream partner on network.** The proposed network will focus on digitally native and tokenised Eurobonds.
-* **UK extends digital securities sandbox to 2032.** The programme extension runs through to 2032.
+* **HSBC RedCoin stablecoin surpasses 100,000 users.** Reserves for the Hong Kong dollar stablecoin rose to HK$593.80 million in its first month.
+* **Mastercard to accept SoFiUSD for card settlement.** SoFi Bank intends to process its credit and debit transactions through SoFiUSD.
+* **Office of the Comptroller of the Currency sets 35% discount.** The Office of the Comptroller of the Currency published the terms in OCC Bulletin 2026-60.
 
 ## The UK angle
-* Euroclear operates D-FMI infrastructure used for international digital bond issuances.
-* Standard Chartered and other UK institutions participate in global digital asset and tokenisation markets.
+* Zodia Markets completed a proof of concept for inter-institutional stablecoin transfers with Toss Bank.
 
 ## What happened
 
-### UK
-* [Lloyds Bank launches tokenised deposit wallet for clients](https://www.bloomberg.com/news/articles/2026-12-07/lloyds-launches-wallet-for-clients-to-have-tokenized-deposits) *(Bloomberg.com)*: Lloyds Bank has launched a wallet for clients to hold tokenised deposits.
-* [UK regulators set out joint tokenisation roadmap for wholesale markets](https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation) *(Bank of England)*: The Financial Conduct Authority and Bank of England set out an 18-point joint roadmap for tokenisation. Nikhil Rathi is chief executive of the FCA.
-* [UK extends Digital Securities Sandbox programme to 2032](https://www.reuters.com/technology/uk-extends-digital-securities-sandbox-programme-2032-2026-12-07/) *(Reuters)*: The UK extended the Digital Securities Sandbox programme to 2032.
-
 ### Banks and payments
-* [Thunes to buy Januar for cross-border stablecoin interoperability](https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability) *(Finextra Research)*: Thunes has agreed to buy Januar for cross-border stablecoin and fiat interoperability.
+* [Mastercard to accept SoFiUSD for card settlement](https://coinmarketcap.com/academy/article/mastercard-to-accept-sofiusd-for-global-card-settlement) *(CoinMarketCap)*: Mastercard announced plans to accommodate SoFiUSD on its Multi-Token Network. SoFi Bank intends to process its credit and debit transactions through SoFiUSD.
+* [HSBC RedCoin passes 100,000 users in first month](https://www.coinspeaker.com/hsbc-redcoin-100000-users-first-month/) *(Coinspeaker)*: HSBC stated that its Hong Kong dollar stablecoin RedCoin passed 100,000 users in its first month. Reserves increased from HK$91.10 million to HK$593.80 million.
+* [Toss Bank and Zodia Markets complete stablecoin transfer test](https://www.tradingview.com/news/chainwire:1ab12569f094b:0-toss-bank-completes-proof-of-concept-for-inter-institutional-stablecoin-transfers-with-zodia-markets/) *(TradingView)*: Toss Bank completed a proof of concept for inter-institutional stablecoin transfers with Zodia Markets on 30 November 2026. The test used USD Coin on an Ethereum testnet.
 
 ### Funds, securities and market infrastructure
-* [Clearstream and Euroclear to build European digital assets network](https://www.globalcustodian.com/clearstream-and-euroclear-partner-to-build-european-digital-assets-network/) *(Global Custodian)*: Clearstream and Euroclear partnered to build a European digital assets network focusing on tokenised Eurobonds.
-* [Yapi Kredi issues $100m digital green bond on Euroclear platform](https://www.ledgerinsights.com/turkeys-yapi-kredi-issues-100m-digital-green-bond-on-euroclears-d-fmi/) *(Ledger Insights)*: Yapi Kredi issued a $100 million digital green bond bought by the International Finance Corporation. The note was issued via Euroclear's D-FMI platform.
-* [Asset managers join Allfunds and Solana tokenised fund venture](https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/) *(Ledger Insights)*: Allfunds Blockchain admitted 29 tokenised funds from 22 asset managers to Project Harmonia with the Solana Foundation. The cohort includes Fidelity International, Schroders and State Street.
-
-### Central banks
-* [Swiss National Bank researchers explore wholesale CBDC on Ethereum](https://www.ledgerinsights.com/snb-researchers-explore-a-wholesale-cbdc-on-ethereum/) *(Ledger Insights)*: Swiss National Bank researchers published a paper exploring a wholesale central bank digital currency on Ethereum. The authors include Thomas Moser alongside executives from SIX and Taurus.
+* [XRP Ledger tokenised fund market grows over tenfold in year](https://www.tradingview.com/news/cointelegraph:eef1d7395094b:0-xrp-ledger-s-tokenized-fund-market-posts-10x-annual-growth-led-by-credit-funds/) *(TradingView)*: Token Terminal stated that the market capitalisation of tokenised funds on XRP Ledger increased to $3.2 billion from $309.6 million over the past year. Holding addresses rose to around 2,800.
 
 ### Regulation and law
-* [European Banking Authority publishes report on stablecoin market growth](https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny) *(EBA News)*: The European Banking Authority published a report on stablecoin developments in the European Union. Global market capitalisation exceeded USD 305 billion in September 2026.
+* [OCC cuts bank fees and sets stablecoin reserve discount](https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/) *(Cryptonews)*: The Office of the Comptroller of the Currency cut 2027 bank assessment rates by 25%. It set a 35% discount on stablecoin reserve assets effective 1 January 2027.
+* [European Banking Authority reports low activity in EU stablecoins](https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba) *(CoinDesk)*: The European Banking Authority reported that nearly two-thirds of EU-licensed stablecoins show little or no market activity.
